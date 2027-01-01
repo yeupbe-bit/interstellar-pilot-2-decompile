@@ -8,6 +8,9 @@ Unity IL2CPP arm64-v8a build. Every class in the game's own assemblies has one `
 > rebuild of the game. It cannot be compiled or used to run the game. All game assets, binaries and the APK
 > itself are not included in this repository.
 
+For a guided tour of the code, including the assemblies, runtime structure, main game systems and the save
+format, read [`docs/CODE-GUIDE.md`](docs/CODE-GUIDE.md).
+
 ## Game / build
 
 - **Game:** Interstellar Pilot 2 (Pixelfactor)
@@ -30,7 +33,6 @@ this job. The scripts are included in [`tools/`](tools/) for transparency:
 - `tools/parse_dump.py` - parses `dump.cs` into structured classes, fields, properties, methods, RVAs and generic instantiations.
 - `tools/lifter.py` - disassembles each method with capstone, builds a reachable control-flow graph, computes register liveness, and lifts instructions into C#-like statements.
 - `tools/generate.py` - emits one `.cs` file per class, plus the manifest.
-- `.github/workflows/decompile.yml` - CI job that downloads the APK, runs the generator and commits the output.
 
 ## How the pseudocode is generated
 
@@ -81,7 +83,7 @@ Lifter errors: **0**.
 | `Pixelfactor.Unity.Utils.dll` | 8 | 51 | 20 | 57 | 77 |
 | **Total** | **2919** | **21893** | **21553** | **721** | **22274** |
 
-Method-level index: the full per-assembly breakdown is in `manifest.json`.
+Method-level index: not committed (22k rows); the full per-assembly breakdown is in `manifest.json`.
 
 ## Assemblies skipped
 
