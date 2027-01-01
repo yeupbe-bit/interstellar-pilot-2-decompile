@@ -1,0 +1,395 @@
+{
+ "game": "Interstellar Pilot 2 (Pixelfactor)",
+ "platform": "Android arm64-v8a",
+ "metadata_version": 29,
+ "game_assemblies": [
+  {
+   "assembly": "Assembly-CSharp.dll",
+   "classes": 13,
+   "methods_declared": 76,
+   "methods_with_rva": 76,
+   "generic_instantiations": 0,
+   "method_bodies_decompiled": 76,
+   "errors": 0
+  },
+  {
+   "assembly": "Pixelfactor.IP.Android.dll",
+   "classes": 2,
+   "methods_declared": 17,
+   "methods_with_rva": 17,
+   "generic_instantiations": 0,
+   "method_bodies_decompiled": 17,
+   "errors": 0
+  },
+  {
+   "assembly": "Pixelfactor.IP.Avatars.dll",
+   "classes": 24,
+   "methods_declared": 53,
+   "methods_with_rva": 52,
+   "generic_instantiations": 2,
+   "method_bodies_decompiled": 54,
+   "errors": 0
+  },
+  {
+   "assembly": "Pixelfactor.IP.Common.dll",
+   "classes": 56,
+   "methods_declared": 5,
+   "methods_with_rva": 2,
+   "generic_instantiations": 0,
+   "method_bodies_decompiled": 2,
+   "errors": 0
+  },
+  {
+   "assembly": "Pixelfactor.IP.OutlawNamesGenerator.dll",
+   "classes": 10,
+   "methods_declared": 45,
+   "methods_with_rva": 45,
+   "generic_instantiations": 0,
+   "method_bodies_decompiled": 45,
+   "errors": 0
+  },
+  {
+   "assembly": "Pixelfactor.IP.SavedGames.V2.BinarySerialization.dll",
+   "classes": 142,
+   "methods_declared": 2358,
+   "methods_with_rva": 2352,
+   "generic_instantiations": 12,
+   "method_bodies_decompiled": 2364,
+   "errors": 0
+  },
+  {
+   "assembly": "Pixelfactor.IP.SavedGames.V2.Model.dll",
+   "classes": 327,
+   "methods_declared": 1964,
+   "methods_with_rva": 1963,
+   "generic_instantiations": 0,
+   "method_bodies_decompiled": 1963,
+   "errors": 0
+  },
+  {
+   "assembly": "Pixelfactor.IP.SpaceUnity.dll",
+   "classes": 12,
+   "methods_declared": 14,
+   "methods_with_rva": 14,
+   "generic_instantiations": 0,
+   "method_bodies_decompiled": 14,
+   "errors": 0
+  },
+  {
+   "assembly": "Pixelfactor.IP.dll",
+   "classes": 2323,
+   "methods_declared": 17291,
+   "methods_with_rva": 16993,
+   "generic_instantiations": 650,
+   "method_bodies_decompiled": 17643,
+   "errors": 0
+  },
+  {
+   "assembly": "Pixelfactor.Math.dll",
+   "classes": 2,
+   "methods_declared": 19,
+   "methods_with_rva": 19,
+   "generic_instantiations": 0,
+   "method_bodies_decompiled": 19,
+   "errors": 0
+  },
+  {
+   "assembly": "Pixelfactor.Unity.Utils.dll",
+   "classes": 8,
+   "methods_declared": 51,
+   "methods_with_rva": 20,
+   "generic_instantiations": 57,
+   "method_bodies_decompiled": 77,
+   "errors": 0
+  }
+ ],
+ "totals": {
+  "assemblies": 11,
+  "classes": 2919,
+  "methods_declared": 21893,
+  "methods_with_rva": 21553,
+  "generic_instantiations": 721,
+  "method_bodies_decompiled": 22274,
+  "instructions_lifted": 1175290,
+  "errors": 0
+ },
+ "skipped_assemblies": [
+  {
+   "assembly": "CrystalFramework.dll",
+   "reason": "Unity / .NET / third-party engine library, not game code"
+  },
+  {
+   "assembly": "Fingers.dll",
+   "reason": "Unity / .NET / third-party engine library, not game code"
+  },
+  {
+   "assembly": "Imphenzia.SpaceForUnity.dll",
+   "reason": "Unity / .NET / third-party engine library, not game code"
+  },
+  {
+   "assembly": "Mono.Security.dll",
+   "reason": "Unity / .NET / third-party engine library, not game code"
+  },
+  {
+   "assembly": "NativeFilePicker.Runtime.dll",
+   "reason": "Unity / .NET / third-party engine library, not game code"
+  },
+  {
+   "assembly": "Newtonsoft.Json.dll",
+   "reason": "Unity / .NET / third-party engine library, not game code"
+  },
+  {
+   "assembly": "Purchasing.Common.dll",
+   "reason": "Unity / .NET / third-party engine library, not game code"
+  },
+  {
+   "assembly": "SimpleFileBrowser.Runtime.dll",
+   "reason": "Unity / .NET / third-party engine library, not game code"
+  },
+  {
+   "assembly": "System.Configuration.dll",
+   "reason": "Unity / .NET / third-party engine library, not game code"
+  },
+  {
+   "assembly": "System.Core.dll",
+   "reason": "Unity / .NET / third-party engine library, not game code"
+  },
+  {
+   "assembly": "System.Data.dll",
+   "reason": "Unity / .NET / third-party engine library, not game code"
+  },
+  {
+   "assembly": "System.Numerics.dll",
+   "reason": "Unity / .NET / third-party engine library, not game code"
+  },
+  {
+   "assembly": "System.Runtime.Serialization.dll",
+   "reason": "Unity / .NET / third-party engine library, not game code"
+  },
+  {
+   "assembly": "System.Xml.Linq.dll",
+   "reason": "Unity / .NET / third-party engine library, not game code"
+  },
+  {
+   "assembly": "System.Xml.dll",
+   "reason": "Unity / .NET / third-party engine library, not game code"
+  },
+  {
+   "assembly": "System.dll",
+   "reason": "Unity / .NET / third-party engine library, not game code"
+  },
+  {
+   "assembly": "Unity.InputSystem.dll",
+   "reason": "Unity / .NET / third-party engine library, not game code"
+  },
+  {
+   "assembly": "Unity.Services.Analytics.dll",
+   "reason": "Unity / .NET / third-party engine library, not game code"
+  },
+  {
+   "assembly": "Unity.Services.Core.Configuration.dll",
+   "reason": "Unity / .NET / third-party engine library, not game code"
+  },
+  {
+   "assembly": "Unity.Services.Core.Device.dll",
+   "reason": "Unity / .NET / third-party engine library, not game code"
+  },
+  {
+   "assembly": "Unity.Services.Core.Environments.Internal.dll",
+   "reason": "Unity / .NET / third-party engine library, not game code"
+  },
+  {
+   "assembly": "Unity.Services.Core.Internal.dll",
+   "reason": "Unity / .NET / third-party engine library, not game code"
+  },
+  {
+   "assembly": "Unity.Services.Core.Registration.dll",
+   "reason": "Unity / .NET / third-party engine library, not game code"
+  },
+  {
+   "assembly": "Unity.Services.Core.Scheduler.dll",
+   "reason": "Unity / .NET / third-party engine library, not game code"
+  },
+  {
+   "assembly": "Unity.Services.Core.Telemetry.dll",
+   "reason": "Unity / .NET / third-party engine library, not game code"
+  },
+  {
+   "assembly": "Unity.Services.Core.Threading.dll",
+   "reason": "Unity / .NET / third-party engine library, not game code"
+  },
+  {
+   "assembly": "Unity.Services.Core.dll",
+   "reason": "Unity / .NET / third-party engine library, not game code"
+  },
+  {
+   "assembly": "Unity.TextMeshPro.dll",
+   "reason": "Unity / .NET / third-party engine library, not game code"
+  },
+  {
+   "assembly": "UnityEngine.AndroidJNIModule.dll",
+   "reason": "Unity / .NET / third-party engine library, not game code"
+  },
+  {
+   "assembly": "UnityEngine.AnimationModule.dll",
+   "reason": "Unity / .NET / third-party engine library, not game code"
+  },
+  {
+   "assembly": "UnityEngine.AudioModule.dll",
+   "reason": "Unity / .NET / third-party engine library, not game code"
+  },
+  {
+   "assembly": "UnityEngine.CoreModule.dll",
+   "reason": "Unity / .NET / third-party engine library, not game code"
+  },
+  {
+   "assembly": "UnityEngine.GridModule.dll",
+   "reason": "Unity / .NET / third-party engine library, not game code"
+  },
+  {
+   "assembly": "UnityEngine.IMGUIModule.dll",
+   "reason": "Unity / .NET / third-party engine library, not game code"
+  },
+  {
+   "assembly": "UnityEngine.InputLegacyModule.dll",
+   "reason": "Unity / .NET / third-party engine library, not game code"
+  },
+  {
+   "assembly": "UnityEngine.InputModule.dll",
+   "reason": "Unity / .NET / third-party engine library, not game code"
+  },
+  {
+   "assembly": "UnityEngine.JSONSerializeModule.dll",
+   "reason": "Unity / .NET / third-party engine library, not game code"
+  },
+  {
+   "assembly": "UnityEngine.ParticleSystemModule.dll",
+   "reason": "Unity / .NET / third-party engine library, not game code"
+  },
+  {
+   "assembly": "UnityEngine.Physics2DModule.dll",
+   "reason": "Unity / .NET / third-party engine library, not game code"
+  },
+  {
+   "assembly": "UnityEngine.PhysicsModule.dll",
+   "reason": "Unity / .NET / third-party engine library, not game code"
+  },
+  {
+   "assembly": "UnityEngine.Purchasing.AppleCore.dll",
+   "reason": "Unity / .NET / third-party engine library, not game code"
+  },
+  {
+   "assembly": "UnityEngine.Purchasing.AppleMacosStub.dll",
+   "reason": "Unity / .NET / third-party engine library, not game code"
+  },
+  {
+   "assembly": "UnityEngine.Purchasing.AppleStub.dll",
+   "reason": "Unity / .NET / third-party engine library, not game code"
+  },
+  {
+   "assembly": "UnityEngine.Purchasing.Security.dll",
+   "reason": "Unity / .NET / third-party engine library, not game code"
+  },
+  {
+   "assembly": "UnityEngine.Purchasing.SecurityCore.dll",
+   "reason": "Unity / .NET / third-party engine library, not game code"
+  },
+  {
+   "assembly": "UnityEngine.Purchasing.Stores.dll",
+   "reason": "Unity / .NET / third-party engine library, not game code"
+  },
+  {
+   "assembly": "UnityEngine.Purchasing.WinRTCore.dll",
+   "reason": "Unity / .NET / third-party engine library, not game code"
+  },
+  {
+   "assembly": "UnityEngine.Purchasing.WinRTStub.dll",
+   "reason": "Unity / .NET / third-party engine library, not game code"
+  },
+  {
+   "assembly": "UnityEngine.Purchasing.dll",
+   "reason": "Unity / .NET / third-party engine library, not game code"
+  },
+  {
+   "assembly": "UnityEngine.ScreenCaptureModule.dll",
+   "reason": "Unity / .NET / third-party engine library, not game code"
+  },
+  {
+   "assembly": "UnityEngine.SharedInternalsModule.dll",
+   "reason": "Unity / .NET / third-party engine library, not game code"
+  },
+  {
+   "assembly": "UnityEngine.SpriteShapeModule.dll",
+   "reason": "Unity / .NET / third-party engine library, not game code"
+  },
+  {
+   "assembly": "UnityEngine.SubsystemsModule.dll",
+   "reason": "Unity / .NET / third-party engine library, not game code"
+  },
+  {
+   "assembly": "UnityEngine.TextCoreFontEngineModule.dll",
+   "reason": "Unity / .NET / third-party engine library, not game code"
+  },
+  {
+   "assembly": "UnityEngine.TextCoreTextEngineModule.dll",
+   "reason": "Unity / .NET / third-party engine library, not game code"
+  },
+  {
+   "assembly": "UnityEngine.TextRenderingModule.dll",
+   "reason": "Unity / .NET / third-party engine library, not game code"
+  },
+  {
+   "assembly": "UnityEngine.TilemapModule.dll",
+   "reason": "Unity / .NET / third-party engine library, not game code"
+  },
+  {
+   "assembly": "UnityEngine.UI.dll",
+   "reason": "Unity / .NET / third-party engine library, not game code"
+  },
+  {
+   "assembly": "UnityEngine.UIElementsModule.dll",
+   "reason": "Unity / .NET / third-party engine library, not game code"
+  },
+  {
+   "assembly": "UnityEngine.UIElementsNativeModule.dll",
+   "reason": "Unity / .NET / third-party engine library, not game code"
+  },
+  {
+   "assembly": "UnityEngine.UIModule.dll",
+   "reason": "Unity / .NET / third-party engine library, not game code"
+  },
+  {
+   "assembly": "UnityEngine.UnityAnalyticsModule.dll",
+   "reason": "Unity / .NET / third-party engine library, not game code"
+  },
+  {
+   "assembly": "UnityEngine.UnityWebRequestModule.dll",
+   "reason": "Unity / .NET / third-party engine library, not game code"
+  },
+  {
+   "assembly": "UnityEngine.VRModule.dll",
+   "reason": "Unity / .NET / third-party engine library, not game code"
+  },
+  {
+   "assembly": "UnityEngine.XRModule.dll",
+   "reason": "Unity / .NET / third-party engine library, not game code"
+  },
+  {
+   "assembly": "UnityEngine.dll",
+   "reason": "Unity / .NET / third-party engine library, not game code"
+  },
+  {
+   "assembly": "UnityUIExtensions.dll",
+   "reason": "Unity / .NET / third-party engine library, not game code"
+  },
+  {
+   "assembly": "__Generated",
+   "reason": "Unity / .NET / third-party engine library, not game code"
+  },
+  {
+   "assembly": "mscorlib.dll",
+   "reason": "Unity / .NET / third-party engine library, not game code"
+  }
+ ],
+ "errors": []
+}

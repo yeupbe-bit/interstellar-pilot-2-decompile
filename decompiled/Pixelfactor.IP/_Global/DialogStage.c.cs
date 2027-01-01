@@ -1,0 +1,55 @@
+// ============================================================================
+// Interstellar Pilot 2 - C#-like pseudocode (IL2CPP, arm64-v8a)
+// Assembly: Pixelfactor.IP.dll
+// Namespace: (global)
+// TypeDefIndex: 2216
+// ============================================================================
+private sealed class DialogStage.<>c
+{
+    // ---- Fields ----
+    public static readonly DialogStage.<>c <>9; // 0x0
+    public static Func<DialogMessage, bool> <>9__24_0; // 0x8
+
+    // ---- Methods ----
+
+    // RVA: 0x2137318 Offset: 0x2137318
+    private static void .cctor()
+    {
+        if ((*(0x3B0BE6E) & 1) != 0) {
+            x20 = &slot(typeof(Pixelfactor.IP.Engine.Comms.DialogStage.<>c));
+            goto L_2137348;
+        }
+        IL2CPP_RUNTIME_CLASS_INIT(typeof(Pixelfactor.IP.Engine.Comms.DialogStage.<>c));
+        *(0x3B0BE6E) = 1;
+        x20 = &slot(typeof(Pixelfactor.IP.Engine.Comms.DialogStage.<>c));
+        L_2137348:
+        il2cpp_helper_0xB0EBB0(MEM64(x20));
+        if (x0 == 0) goto L_2137384;
+        System.Object.ctor(x0);
+        MEM64(MEM64(MEM64(x20) + 0xB8)) = x0;
+        IL2CPP_WRITE_BARRIER(MEM64(MEM64(x20) + 0xB8), x0); // tail call
+        return;
+        L_2137384:
+        IL2CPP_THROW_NULL_REFERENCE(x0);
+    }
+
+    // RVA: 0x2137388 Offset: 0x2137388
+    public void .ctor()
+    {
+        System.Object.ctor(this); // tail call
+        return;
+    }
+
+    // RVA: 0x2137390 Offset: 0x2137390
+    internal bool <GetRandomMessage>b__24_0(DialogMessage e)
+    {
+        if (e == 0) {
+            x0 = this;
+            x1 = e;
+            goto L_21373A4;
+        }
+        return MEM8(e + 0x2C);
+        L_21373A4:
+        IL2CPP_THROW_NULL_REFERENCE(x0);
+    }
+}
