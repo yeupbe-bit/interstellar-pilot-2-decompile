@@ -1,0 +1,6 @@
+apk/
+out/
+game.apk
+dump_parsed.pkl
+__pycache__/
+*.pyc

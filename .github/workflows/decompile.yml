@@ -1,0 +1,88 @@
+name: Decompile game assemblies
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/decompile.yml'
+      - 'tools/**'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  decompile:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install Python dependencies
+        run: pip install capstone==5.0.7 pyelftools
+
+      - name: Fetch lifter scripts
+        run: |
+          mkdir -p tools
+          curl -fsSL -o /tmp/ip2-tools.tar.gz "https://envs.sh/yHAktUfR.gz"
+          tar xzf /tmp/ip2-tools.tar.gz -C tools
+          ls -la tools
+
+      - name: Download APK and unpack IL2CPP metadata
+        run: |
+          mkdir -p apk
+          python3 - <<'PY'
+          import urllib.request, re, http.cookiejar, os, sys
+          url = "https://drive.usercontent.google.com/download?id=11M0sxax-Q9Rf-9WE2EJH8MiQFpyqLYso&export=download"
+          cj = http.cookiejar.CookieJar()
+          op = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(cj))
+          op.addheaders = [('User-Agent', 'Mozilla/5.0')]
+          r = op.open(url, timeout=60)
+          data = r.read()
+          if data[:2] != b'PK':
+              txt = data.decode('utf-8', 'ignore')
+              m = re.search(r'name="uuid"\s+value="([^"]+)"', txt) or re.search(r'uuid=([0-9A-Za-z_-]+)', txt)
+              if not m:
+                  print(txt[:1500]); sys.exit(1)
+              r2 = op.open(url + "&confirm=t&uuid=" + m.group(1), timeout=180)
+              with open('apk/game.apk', 'wb') as f:
+                  while True:
+                      b = r2.read(1 << 20)
+                      if not b: break
+                      f.write(b)
+          else:
+              open('apk/game.apk', 'wb').write(data)
+          print('apk size', os.path.getsize('apk/game.apk'))
+          PY
+          unzip -o -q apk/game.apk \
+            'lib/arm64-v8a/libil2cpp.so' \
+            'lib/arm64-v8a/script.json' \
+            'lib/arm64-v8a/stringliteral.json' \
+            'lib/arm64-v8a/dump.cs' \
+            -d apk
+          ls -la apk/lib/arm64-v8a
+
+      - name: Run lifter
+        run: |
+          python3 tools/generate.py
+
+      - name: Commit generated pseudocode
+        run: |
+          rm -rf decompiled
+          cp -r out/decompiled decompiled
+          cp out/manifest.json manifest.json
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A decompiled manifest.json tools
+          if git diff --cached --quiet; then
+            echo "nothing to commit"
+          else
+            git commit -m "Generate C#-like pseudocode for all game-assembly classes"
+            git push
+          fi
